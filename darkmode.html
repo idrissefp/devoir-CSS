@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dark Mode</title>
+    <style>
+
+        /* Fond */
+        body {
+            background-color: #5c2b6d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Boite qui contient ma lune */
+        .logo-lune {
+            position: relative;
+            width: 140px;
+            height: 60px;
+            background-color: #f6f275;
+            border-radius: 50px; 
+        }
+
+        /* Le cercle violet qui contient ma lune */
+        .logo-lune::before {
+            content: "";
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            width: 44px;
+            height: 44px;
+            background-color: #5c2b6d;
+            border-radius: 50%;
+        }
+
+        /* ma lune jaune */
+        .logo-lune::after {
+            content: "";
+            position: absolute;
+            top: 15px;
+            left: 22px;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            box-shadow: -5px 3px 0 0 #f6f275;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo-lune"></div>
+
+</body>
+</html>
